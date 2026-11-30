@@ -19,6 +19,9 @@ def test_github_pages_landing_page_has_share_metadata() -> None:
     assert 'name="description"' in landing_page
     assert 'property="og:title"' in landing_page
     assert 'property="og:description"' in landing_page
+    assert 'href="https://martinminart.github.io/procurely-spend-analytics/"' in landing_page
+    assert 'href="https://procurely-spend-analytics.streamlit.app/"' in landing_page
+    assert 'rel="noopener noreferrer"' in landing_page
     assert (docs_path / "assets" / "procurely-favicon.svg").is_file()
 
 
